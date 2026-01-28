@@ -1,0 +1,7 @@
+{
+  "name": "Nishat S. Portfolio & CMS",
+  "description": "A high-end professional portfolio with an integrated admin CMS and resume request management system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
